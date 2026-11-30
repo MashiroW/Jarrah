@@ -6,15 +6,15 @@
 
 **Silver, brought up to today's standards.**
 
-[![Version](https://img.shields.io/badge/version-1.3.2-2ea44f?style=for-the-badge)](https://github.com/MashiroW/Jarrah/releases/latest) [![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge)](#what-you-need) [![Needs Silver 2017](https://img.shields.io/badge/needs-Silver%20(2017)-b8860b?style=for-the-badge)](#what-you-need) [![Discord](https://img.shields.io/badge/Discord-join-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/HXs2p2m7Z5)
+[![Version](https://img.shields.io/badge/version-1.3.2-2ea44f?style=for-the-badge)](https://github.com/MashiroW/Jarrah/releases/latest) [![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge)](#what-you-need) [![GPU: NVIDIA 4 GB+, during installation only](https://img.shields.io/badge/GPU-NVIDIA%204%20GB%2B%20%C2%B7%20installation%20only-76B900?style=for-the-badge&logo=nvidia&logoColor=white)](#what-you-need) [![Needs Silver 2017](https://img.shields.io/badge/needs-Silver%20(2017)-b8860b?style=for-the-badge)](#what-you-need) [![Discord](https://img.shields.io/badge/Discord-join-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/HXs2p2m7Z5)
 
 </div>
 
 ---
 
 **Jarrah** is a mod for *Silver*, the 1999 action RPG, built on the 2017 release you already own. It adds what the
-game never had: HD pictures, 60 frames a second, co-op, new game modes. Every enhancement can be switched on or
-off, and the game as it was is always one key away.
+game never had: HD pictures, 60 frames a second, co-op, new game modes (some of them were lost from the 1999 version).
+Every enhancement can be switched on or off, and the game as it was is always one key away.
 
 > [!WARNING]
 > **Jarrah is still experimental.** It is a young project and you may run into bugs. If something goes wrong,
@@ -37,8 +37,8 @@ off, and the game as it was is always one key away.
 
 - **Your own copy of *Silver***, the 2017 version, from Steam or GOG. Jarrah does not contain the game.
 - **Windows.**
-- For the HD assets only (optional): an **NVIDIA graphics card** (4 GB or more), free disk space, and an Internet
-  connection the first time.
+- For the HD assets only (optional): an **NVIDIA graphics card** (4 GB or more), **during the installation only**,
+  free disk space, and an Internet connection the first time.
 
 Your saved games are never touched.
 
@@ -65,7 +65,7 @@ offered, and you make one at a time:
 |---|---|---|
 | **Result** | A clear step up from the original | The finest: visible at 1080p, striking at 1440p and 4K |
 | **Time to make** | A few hours | Several days |
-| **Graphics card** | NVIDIA, 4 GB or more | NVIDIA, 8 GB or more |
+| **Graphics card** (installation only) | NVIDIA, 4 GB or more | NVIDIA, 8 GB or more |
 | **Disk space** | About 22 GB | About 22 GB |
 | **With the cutscenes** | +57 GB, about 4 hours more | +57 GB, about a day more |
 
