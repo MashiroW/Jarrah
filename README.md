@@ -6,7 +6,7 @@
 
 **Silver, brought up to today's standards.**
 
-[![Version](https://img.shields.io/badge/version-1.3.2-2ea44f?style=for-the-badge)](https://github.com/MashiroW/Jarrah/releases/latest) [![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge)](#what-you-need) [![GPU: NVIDIA 4 GB+, during installation only](https://img.shields.io/badge/GPU-NVIDIA%204%20GB%2B%20%C2%B7%20installation%20only-76B900?style=for-the-badge&logo=nvidia&logoColor=white)](#what-you-need) [![Needs Silver 2017](https://img.shields.io/badge/needs-Silver%20(2017)-b8860b?style=for-the-badge)](#what-you-need) [![Discord](https://img.shields.io/badge/Discord-join-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/HXs2p2m7Z5)
+[![Version](https://img.shields.io/badge/version-1.3.2-2ea44f?style=for-the-badge)](https://github.com/MashiroW/Jarrah/releases/latest) [![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge)](#what-you-need) [![GPU: NVIDIA 4 GB+](https://img.shields.io/badge/GPU-NVIDIA%204%20GB%2B-76B900?style=for-the-badge&logo=nvidia&logoColor=white)](#what-you-need) [![Needs Silver 2017](https://img.shields.io/badge/needs-Silver%20(2017)-b8860b?style=for-the-badge)](#what-you-need) [![Discord](https://img.shields.io/badge/Discord-join-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/HXs2p2m7Z5)
 
 </div>
 
@@ -40,7 +40,7 @@ Every enhancement can be switched on or off, and the game as it was is always on
 ## What you need
 
 - **Your own copy of *Silver***, the 2017 version, from Steam or GOG. Jarrah does not contain the game.
-- **Windows.**
+- **Windows** (the project has not been tested on Linux yet).
 - For the HD assets only (optional): an **NVIDIA graphics card** (4 GB or more), **during the installation only**,
   free disk space, and an Internet connection the first time.
 
