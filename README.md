@@ -16,6 +16,10 @@
 game never had: HD pictures, 60 frames a second, co-op, new game modes (some of them were lost from the 1999 version).
 Every enhancement can be switched on or off, and the game as it was is always one key away.
 
+### Jarrah aims at one complete experience of *Silver*, with everything at once.
+
+### Would you rather play the original game exactly as it was, in the best conditions on a modern PC? Try [Verdante](https://github.com/MashiroW/Verdante): a ready-to-play Windows 98 SE virtual machine (86Box) for the 1999 game.
+
 > [!WARNING]
 > **Jarrah is still experimental.** It is a young project and you may run into bugs. If something goes wrong,
 > please [**open an issue**](https://github.com/MashiroW/Jarrah/issues/new): every report helps make Jarrah better for
