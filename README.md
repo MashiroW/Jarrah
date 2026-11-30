@@ -18,7 +18,8 @@ Every enhancement can be switched on or off, and the game as it was is always on
 
 ### Jarrah aims at one complete experience of *Silver*, with everything at once.
 
-### Would you rather play the original game exactly as it was, in the best conditions on a modern PC? Try [Verdante](https://github.com/MashiroW/Verdante): a ready-to-play Windows 98 SE virtual machine (86Box) for the 1999 game.
+*If you would rather play the original 1999 game exactly as it was, in the best conditions on a modern PC, have a look
+at [Verdante](https://github.com/MashiroW/Verdante), a ready-to-play Windows 98 SE virtual machine (86Box).*
 
 > [!WARNING]
 > **Jarrah is still experimental.** It is a young project and you may run into bugs. If something goes wrong,
