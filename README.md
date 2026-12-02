@@ -77,6 +77,8 @@ offered, and you make one at a time:
 You can stop at any time: what is made is kept, and running the Setup again goes on from there. The Setup shows
 exactly how much time and space your choice needs before it starts.
 
+<img src="https://github.com/user-attachments/assets/6ce40197-499e-4e14-ab35-ef5ad8a4fc63" alt="Two rooms of the game, first in the original 4:3 picture, then widened to 16:9" width="100%">
+
 ## Playing
 
 Everything is in the game's own menus:
