@@ -132,6 +132,12 @@ If you want to see it arrive, the best way to help is to **give this repository 
 right of this page). Every star gives the project a little more visibility and a lot more motivation to finish it.
 Thank you for your support!
 
+## Why is it not open source?
+
+I would have liked Jarrah to be open source. Following negotiations with THQ Nordic that did not go the way I had hoped, I have decided not to publish its source code for now. I did my best for things to turn out differently, and I am truly sorry about this situation.
+
+**To be clear: Jarrah contains no code and no files from the game, and its code is entirely my own work.** To play, you need your own copy of Silver.
+
 ## Community
 
 Questions, feedback, or just want to follow the project? Join the [Discord](https://discord.gg/HXs2p2m7Z5).
