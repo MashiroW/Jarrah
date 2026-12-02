@@ -26,6 +26,10 @@ at [Verdante](https://github.com/MashiroW/Verdante), a ready-to-play Windows 98 
 > please [**open an issue**](https://github.com/MashiroW/Jarrah/issues/new): every report helps make Jarrah better for
 > everyone. See [Report a bug](#report-a-bug) for what to put in it.
 
+<div align="center">
+<a href="https://github.com/MashiroW/Jarrah/raw/main/docs/trailer.mp4"><img src="docs/trailer_thumb.jpg" alt="Watch the Jarrah trailer" width="100%"></a>
+</div>
+
 ## What it adds
 
 | | |
