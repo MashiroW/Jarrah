@@ -1,5 +1,6 @@
 <div align="center">
 <img src="docs/logo.png" alt="Jarrah" width="70%">
+<p>Consider starring the project !</p>
 <br><br>
 
 [![Version](https://img.shields.io/badge/version-1.3.2-2ea44f?style=for-the-badge)](https://github.com/MashiroW/Jarrah/releases/latest) [![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge)](#what-you-need) [![GPU: NVIDIA 4 GB+](https://img.shields.io/badge/GPU-NVIDIA%204%20GB%2B-76B900?style=for-the-badge&logo=nvidia&logoColor=white)](#what-you-need) [![Needs Silver 2017](https://img.shields.io/badge/needs-Silver%20(2017)-b8860b?style=for-the-badge)](#what-you-need) [![Discord](https://img.shields.io/badge/Discord-join-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/HXs2p2m7Z5)
