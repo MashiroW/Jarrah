@@ -114,7 +114,6 @@ All of these are in **Options → Advanced Options**, sorted by the same categor
 | **Party Screen Fix** | <sub>Fixes an original bug: after a conversation, the party screen's buttons stopped working.</sub> |
 | **Live Music Volume** | <sub>The music volume slider changes the music playing at once, not only the next one.</sub> |
 | **No Lost Clicks** | <sub>A very quick click, pressed and released between two frames, is never lost.</sub> |
-| **Back Button Sound** | <sub>The Back button of the in-game menu plays its sound, like every other Back button.</sub> |
 
 </details>
 
@@ -131,7 +130,6 @@ All of these are in **Options → Advanced Options**, sorted by the same categor
 | **AI Line of Fire** | <sub>Companions cast their globe only when the bolt can reach its target, otherwise they first walk to a clear shot. No more magic wasted against a wall.</sub> |
 | **Instant Pointer** | <sub>The pointer moves at once with the mouse, without waiting for the next frame.</sub> |
 | **Low Latency** | <sub>No frames queued by the graphics driver: you always see the latest frame, for less input lag.</sub> |
-| **Steam Playtime** | <sub>Steam shows you playing Silver while Jarrah runs, and counts your hours.</sub> |
 | **Start in a Window** | <sub>The game starts in a 1280 × 960 window instead of full screen.</sub> |
 
 </details>
